@@ -1,0 +1,80 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #121212; /* خلفية غامقة */
+  color: #f1f1f1; /* النصوص فاتحة */
+}
+
+#game {
+  position: relative;
+  margin: 20px auto;
+  width: 400px;
+  height: 500px;
+  background: #1e1e1e; /* مساحة اللعبة غامقة */
+  border: 2px solid #444;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.3); /* لمعة خفيفة */
+}
+
+#basket {
+  position: absolute;
+  bottom: 10px;
+  left: 170px;
+  width: 60px;
+  height: 20px;
+  background: #0d47a1; /* أزرق غامق */
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(33, 150, 243, 0.6);
+}
+
+#ball {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  background: #00ff7f; /* أخضر فاتح */
+  border-radius: 50%;
+  box-shadow: 0 0 10px #00ff7f;
+}
+
+p {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ألوان الأزرار */
+#startBtn {
+  background: #2e7d32; /* أخضر غامق */
+}
+#startBtn:hover {
+  background: #388e3c;
+}
+
+#stopBtn {
+  background: #c62828; /* أحمر غامق */
+}
+#stopBtn:hover {
+  background: #e53935;
+}
+
+#restartBtn {
+  background: #1565c0; /* أزرق غامق */
+}
+#restartBtn:hover {
+  background: #1976d2;
+}
